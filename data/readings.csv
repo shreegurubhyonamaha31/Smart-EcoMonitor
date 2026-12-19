@@ -1,0 +1,4 @@
+voltage_V,current_A,power_W,energy_kWh,estimated_bill,bin_fill_percent
+12.00,0.500,6.00,0.00600,0.04,90
+10.00,4.000,40.00,0.04000,0.30,5
+10.00,2.000,20.00,0.02000,0.15,4
